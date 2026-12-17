@@ -1,5 +1,5 @@
 <h1 align="center">Namrata Kundu</h1>
-<h3 align="center">BCA Student | IEM '28</h3>
+<h3 align="center">BCA Student | IEM '27</h3>
 
 ![linkedin_banner](https://github.com/user-attachments/assets/24c62b12-6024-4451-9c7c-650a6c15cf65)
 
