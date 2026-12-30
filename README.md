@@ -1,25 +1,84 @@
+
 <h1 align="center">Namrata Kundu</h1>
+
 <h3 align="center">BCA Student | IEM '27</h3>
 
-![linkedin_banner](https://github.com/user-attachments/assets/24c62b12-6024-4451-9c7c-650a6c15cf65)
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2500&pause=900&color=FFFFFF&background=1B2B52&center=true&vCenter=true&width=550&height=45&lines=Tech+Enthusiast;Java+%26+Python+Programmer;Creative+Thinker;Continuous+Learner;Building+Ideas+Into+Solutions" alt="Typing SVG" />
+</p>
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/24c62b12-6024-4451-9c7c-650a6c15cf65" width="100%" alt="Namrata Kundu Banner"/>
+</p>
+
+---
+
+<h2 align="center">👋 About Me</h2>
+
+<p align="center">
+  I'm Namrata, a BCA student passionate about programming, technology and creative problem-solving.
+  <br/>
+  I enjoy building practical solutions, exploring new technologies and collaborating on ideas.
+  <br/>
+  Beyond coding, I love public speaking, creative arts and taking up leadership opportunities.
+</p>
+
+---
 
 <h2 align="center">💻 Tech Stack</h2>
-<h5 align = "center">- Programming: Python, Java  <br>
-- Query Language: MySQL  <br><br>
-</h5> 
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)  ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+<p align="center">
+  <strong>Languages & Database</strong>
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=java,python,mysql" alt="Java Python MySQL"/>
+</p>
 
-<h2 align="center">🌐 Connect With Me</h2>
+<p align="center">
+  <strong>Tools & Platforms</strong>
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,canva" alt="Git GitHub VS Code Canva"/>
+</p>
 
-[![Instagram](https://img.shields.io/static/v1?message=Instagram&logo=instagram&labelColor=262c2d&color=E4405F&logoColor=ffffff&label=&style=for-the-badge)](https://www.instagram.com/nkoffscript/?hl=en)
-&nbsp;&nbsp;
-[![Gmail](https://img.shields.io/static/v1?message=Gmail&logo=gmail&labelColor=262c2d&color=EA4335&logoColor=white&label=&style=for-the-badge)](mailto:namratakundu22work@gmail.com)
-&nbsp;&nbsp;
-[![LinkedIn](https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&labelColor=262c2d&color=0A66C2&logoColor=white&label=&style=for-the-badge)](https://linkedin.com/in/namrata-kundu-44aa39318)
+---
+
+<h2 align="center">🚀 Projects</h2>
+
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/namrata-21-kundu" target="_blank">
+        <img src="https://img.shields.io/badge/ServiceVault-1B2B52?style=for-the-badge&logo=github&logoColor=white" alt="ServiceVault"/>
+      </a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/namrata-21-kundu" target="_blank">
+        <img src="https://img.shields.io/badge/Electricity_Data_Analyzer-1B2B52?style=for-the-badge&logo=github&logoColor=white" alt="Electricity Data Analyzer"/>
+      </a>
+    </td>
+  </tr>
+</table>
+
+---
 
 <h2 align="center">📊 GitHub Stats</h2>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=namrata-21-kundu&theme=tokyonight" />
+</p>
+
+---
+
+<h2 align="center">🌐 Connect With Me</h2>
+
+<p align="center">
+  <a href="https://www.instagram.com/nkoffscript/?hl=en" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+  </a>
+  &nbsp;
+  <a href="mailto:namratakundu22work@gmail.com?subject=Hello%20Namrata" target="_blank">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  &nbsp;
+  <a href="https://linkedin.com/in/namrata-kundu-44aa39318" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
 </p>
