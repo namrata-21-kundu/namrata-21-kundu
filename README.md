@@ -10,21 +10,15 @@
   <img src="https://github.com/user-attachments/assets/24c62b12-6024-4451-9c7c-650a6c15cf65" width="100%" alt="Namrata Kundu Banner"/>
 </p>
 
-<p align="center">
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"/>
-  &nbsp; 💻 &nbsp; 🚀 &nbsp; 🎨 &nbsp; ✨ &nbsp; 🌱 &nbsp;
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"/>
-</p>
-
 <h2 align="center">👋 About Me</h2>
 
-<p align="center">
-  I'm Namrata, a BCA student passionate about programming, technology and creative problem-solving.
-  <br/>
-  I enjoy building practical solutions, exploring new technologies and collaborating on ideas.
-  <br/>
-  Beyond coding, I love public speaking, creative arts and taking up leadership opportunities.
-</p>
+Hey there! I'm **Namrata**, passionate about programming, problem-solving, and exploring the possibilities of technology.
+
+I enjoy building practical software solutions, working with databases, participating in technical events, and collaborating with people to turn ideas into reality.
+
+-  Interested in Java, Python and database management.
+-  Exploring software development and data analytics.
+- A creative thinker passionate about technology, exploring new innovations and building practical solutions.
 
 <h2 align="center">💻 Tech Stack</h2>
 
@@ -75,9 +69,9 @@
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
   </a>
   &nbsp;
-  <a href="mailto:namratakundu22work@gmail.com?subject=Hello%20Namrata">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
+  <a href="javascript:void(0)" onclick="navigator.clipboard.writeText('namratakundu22work@gmail.com')">
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
   &nbsp;
   <a href="https://linkedin.com/in/namrata-kundu-44aa39318" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
