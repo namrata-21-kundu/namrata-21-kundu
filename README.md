@@ -10,33 +10,35 @@
 
 </div>
 
-## 👋 About Me
+<img width="1493" height="336" alt="Gemini_Generated_Image_4668af176f93d23f" src="https://github.com/user-attachments/assets/d3f6a010-21ad-45c2-be5d-8405d2f6809a" />
 
-I am a BCA student who enjoys turning ideas into practical software solutions. I am especially interested in programming, databases, data analytics, and collaborative project work.
 
-- 💻 Building with **Java**, **Python**, and **MySQL**
-- 🌱 Exploring software development and data analytics
-- 🤝 Enjoying technical events, teamwork, and continuous learning
-- 🎯 Interested in writing clean, useful, and maintainable code
-
-## 🛠️ Tech Stack
+I'm Namrata, someone who enjoys bringing ideas to life through code, creativity, and practical problem-solving. With an interest in **Java, Python, and MySQL**, I enjoy exploring technology, building meaningful solutions, working with data, and finding ways to simplify everyday challenges. Beyond coding, I'm drawn to collaborative projects, technical events, creative pursuits, and opportunities to take initiative and learn something new. I believe in staying curious, thinking beyond conventional approaches, and continuously growing as a developer while creating solutions that are practical, reliable, and purposeful.
 
 <div align="center">
 
-| Languages & Databases | Developer Tools |
-| :---: | :---: |
-| <img src="https://skillicons.dev/icons?i=java,python,mysql" alt="Java, Python, and MySQL" /> | <img src="https://skillicons.dev/icons?i=git,github,vscode,canva" alt="Git, GitHub, VS Code, and Canva" /> |
+<img src="https://skillicons.dev/icons?i=java,python,mysql" alt="Java, Python, and MySQL" /> <img src="https://skillicons.dev/icons?i=git,github,vscode,canva" alt="Git, GitHub, VS Code, and Canva" /> 
 
 </div>
 
 ## 🚀 Featured Projects
-
 <div align="center">
 
-| Project | Description | Tech |
-| --- | --- | --- |
-| [**ServiceVault**](https://github.com/namrata-21-kundu/Repair-Warranty-Management-Software) | A repair and warranty management software project for organizing service workflows. | Java • MySQL |
-| [**Electricity Data Analyzer**](https://github.com/namrata-21-kundu/Electricity-Data-Analyzer) | Analyzes electricity data and presents meaningful insights from the dataset. | Python • Data Analysis |
+<a href="https://github.com/namrata-21-kundu/Repair-Warranty-Management-Software">
+  <img src="https://img.shields.io/badge/ServiceVault-1B4395?style=for-the-badge&logo=java&logoColor=white" />
+</a>
+
+<a href="https://github.com/namrata-21-kundu/Electricity-Data-Analyzer">
+  <img src="https://img.shields.io/badge/Electricity_Data_Analyzer-2864B4?style=for-the-badge&logo=python&logoColor=white" />
+</a>
+
+<a href="https://github.com/namrata-21-kundu/Learning-Java-Repository">
+  <img src="https://img.shields.io/badge/Zero_to_Hero_in_Java-1B4395?style=for-the-badge&logo=java&logoColor=white" />
+</a>
+
+<a href="https://github.com/namrata-21-kundu/Autonomous-User-Responsive-Robotic-Assistant">
+  <img src="https://img.shields.io/badge/Autonomous_Robotic_Assistant-2864B4?style=for-the-badge&logo=arduino&logoColor=white" />
+</a>
 
 </div>
 
