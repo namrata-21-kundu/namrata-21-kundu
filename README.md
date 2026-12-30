@@ -46,12 +46,12 @@
 <table align="center">
   <tr>
     <td align="center" width="50%">
-      <a href="https://github.com/namrata-21-kundu" target="_blank">
+      <a href="https://github.com/namrata-21-kundu/Repair-Warranty-Management-Software" target="_blank">
         <img src="https://img.shields.io/badge/ServiceVault-1B2B52?style=for-the-badge&logo=github&logoColor=white" alt="ServiceVault"/>
       </a>
     </td>
     <td align="center" width="50%">
-      <a href="https://github.com/namrata-21-kundu" target="_blank">
+      <a href="https://github.com/namrata-21-kundu/Electricity-Data-Analyzer" target="_blank">
         <img src="https://img.shields.io/badge/Electricity_Data_Analyzer-1B2B52?style=for-the-badge&logo=github&logoColor=white" alt="Electricity Data Analyzer"/>
       </a>
     </td>
