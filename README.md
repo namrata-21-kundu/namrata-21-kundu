@@ -66,7 +66,7 @@ I'm Namrata, someone who enjoys bringing ideas to life through code, creativity,
     <img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" />
   </a>
   &nbsp;&nbsp;
-  <a href="namratakundu.in">
+  <a href="https://www.namratakundu.in">
     <img src="https://github.com/user-attachments/assets/3883cd73-2279-4da0-b45e-1a9bfb19275b"
          alt="Portfolio"
          width="48"
